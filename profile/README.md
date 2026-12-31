@@ -1,12 +1,16 @@
-## Hi there 👋
+# Hey, we're Tavio! 👋
 
-<!--
+We build things for the web and explore ideas through code.
 
-**Here are some ideas to get you started:**
+From useful tools to creative experiments, Tavio is a place to learn,
+create, and share projects with others.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+## What we're working on
+
+- 🌐 Web projects
+- 🛠️ Tools and applications
+- 💡 New ideas and experiments
+
+---
+
+**Built with curiosity.**
