@@ -10,7 +10,8 @@ create, and share projects with others.
 - 🌐 Web projects
 - 🛠️ Tools and applications
 - 💡 New ideas and experiments
-
 ---
 
 **Built with curiosity.**
+
+ *🕐 Btw we previously operated under the name Aktiv Labs, and you can still find our old projects in the list of repositories.*
